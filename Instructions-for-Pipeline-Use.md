@@ -1,8 +1,15 @@
 # **Instructions**
 
-## Installation
-
-#### Trimmomatic [Trimmomatic Installation](https://github.com/timflutre/trimmomatic)
+## Dependencies
+* Python3 
+  * [Biopython](https://biopython.org/wiki/Download) 
+  * [Blast](https://pypi.org/project/blast/) or [If using anaconda](https://anaconda.org/bioconda/blast) (used in HybPiper) 
+  * [Exonerate](https://www.ebi.ac.uk/about/vertebrate-genomics/software/exonerate) (used in HybPiper)
+  * [SPAdes](http://cab.spbu.ru/files/release3.12.0/manual.html) (used in HybPiper)
+  * [GNU Parallel](https://www.gnu.org/software/parallel/) (used in HybPiper)
+  * [BWA](https://github.com/lh3/bwa) (used in HybPiper)
+  * [Samtools 1.2 or later](https://github.com/samtools/samtools) (Used in HybPiper)
+[Trimmomatic Installation](https://github.com/timflutre/trimmomatic)
 
 
 ## Running Pipeline
