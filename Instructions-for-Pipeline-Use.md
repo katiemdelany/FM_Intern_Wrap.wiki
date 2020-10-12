@@ -2,6 +2,7 @@
 
 ## Installation
 
+#### Trimmomatic [Trimmomatic Installation](https://github.com/timflutre/trimmomatic)
 
 
 ## Running Pipeline
