@@ -9,8 +9,8 @@
   * [GNU Parallel](https://www.gnu.org/software/parallel/) (used in HybPiper)
   * [BWA](https://github.com/lh3/bwa) (used in HybPiper)
   * [Samtools 1.2 or later](https://github.com/samtools/samtools) (Used in HybPiper)
-  *[Trimmomatic Installation](https://github.com/timflutre/trimmomatic)
-  *[Muscle](https://pypi.org/project/muscle/)
+  * [Trimmomatic Installation](https://github.com/timflutre/trimmomatic)
+  * [Muscle](https://pypi.org/project/muscle/)
 
 
 ## Running Pipeline
