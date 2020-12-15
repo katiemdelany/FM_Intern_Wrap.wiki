@@ -19,3 +19,8 @@
 ```
 git clone https://github.com/katiemdelany/FM_Intern_Wrap.git
 ```
+### Three input options for this pipeline: Target enriched data, whole genome data, assembly data.
+#### To run with target enriched data:
+```
+python3 main_wrap.py -target_enrichment_data ~/Path/To/Dataset
+```
