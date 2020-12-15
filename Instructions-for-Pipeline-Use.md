@@ -9,8 +9,8 @@
   * [GNU Parallel](https://www.gnu.org/software/parallel/) (used in HybPiper)
   * [BWA](https://github.com/lh3/bwa) (used in HybPiper)
   * [Samtools 1.2 or later](https://github.com/samtools/samtools) (Used in HybPiper)
-[Trimmomatic Installation](https://github.com/timflutre/trimmomatic)
-[Muscle](https://pypi.org/project/muscle/)
+  *[Trimmomatic Installation](https://github.com/timflutre/trimmomatic)
+  *[Muscle](https://pypi.org/project/muscle/)
 
 
 ## Running Pipeline
@@ -22,5 +22,5 @@ git clone https://github.com/katiemdelany/FM_Intern_Wrap.git
 ### Three input options for this pipeline: Target enriched data, whole genome data, assembly data.
 #### To run with target enriched data:
 ```
-python3 main_wrap.py -target_enrichment_data ~/Path/To/Dataset
+python3 main_wrap.py -target_enrichment_data ~/Path/To/Dataset/
 ```
