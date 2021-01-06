@@ -16,7 +16,7 @@
 
 ## Running Pipeline
 
-#### Cloning github repository FM_Intern_Wrap
+#### Cloning github repository FM_Intern_Wrap. Clone into home directory.
 ```
 git clone https://github.com/katiemdelany/FM_Intern_Wrap.git
 ```
