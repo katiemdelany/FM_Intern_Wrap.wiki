@@ -12,6 +12,7 @@
   * [Trimmomatic Installation](https://github.com/timflutre/trimmomatic)
   * [Muscle](https://pypi.org/project/muscle/)
   * [FASconCAT-G](https://github.com/PatrickKueck/FASconCAT-G.git)
+  * [Mafft](https://mafft.cbrc.jp/alignment/software/linux.html) or [Conda link](https://anaconda.org/bioconda/mafft)
 
 
 ## Running Pipeline
