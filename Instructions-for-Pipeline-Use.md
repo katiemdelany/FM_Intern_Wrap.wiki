@@ -11,6 +11,7 @@
   * [Samtools 1.2 or later](https://github.com/samtools/samtools) (Used in HybPiper)
   * [Trimmomatic Installation](https://github.com/timflutre/trimmomatic)
   * [Muscle](https://pypi.org/project/muscle/)
+  * [FASconCAT-G](https://github.com/PatrickKueck/FASconCAT-G.git)
 
 
 ## Running Pipeline
@@ -19,8 +20,16 @@
 ```
 git clone https://github.com/katiemdelany/FM_Intern_Wrap.git
 ```
-### Three input options for this pipeline: Target enriched data, whole genome data, assembly data.
+### Three input options for this pipeline: Target enriched data, whole genome data, assembly data. Flag must be followed by the path to the directory containing sequencing reads or assemblies. 
 #### To run with target enriched data:
 ```
 python3 main_wrap.py -target_enrichment_data ~/Path/To/Dataset/
+```
+#### To run with whole genome sequencing data:
+```
+python3 main_wrap.py -whole_genome_data ~/Path/To/Dataset/
+```
+#### To run with assembly data:
+```
+python3 main_wrap.py -assemblies ~/Path/To/Assemblies/
 ```
