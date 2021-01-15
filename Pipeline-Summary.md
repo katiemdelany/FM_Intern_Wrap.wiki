@@ -1,4 +1,4 @@
-# Pipeline Details
+## Pipeline option outline
 
 ### Option 1: Target Enrichment Data
 ```
