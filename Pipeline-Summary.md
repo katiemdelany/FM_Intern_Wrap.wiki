@@ -1,5 +1,5 @@
 # Pipeline Details
-=====
+
 ### Option 1: Target Enrichment Data
 ```
  python3 main_wrap.py -target_enrichment_data ~/path/to/dataset 
